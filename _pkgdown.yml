@@ -1,0 +1,25 @@
+url: https://x-biosignal.github.io/PhysioHDEMG/
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#2c3e50"
+navbar:
+  structure:
+    left: [reference, articles, news]
+    right: [search, github]
+reference:
+  - title: Recordings and simulations
+    contents:
+      - readHDEMG
+      - hdemgToPhysioExperiment
+      - make_hdemg_sim
+  - title: Decomposition and motor unit matching
+    contents:
+      - hdEMGDecompose
+      - matchMotorUnits
+      - muTrainOverlap
+  - title: Motor unit activity
+    contents:
+      - muPulseTrains
+      - muFiringStats
+      - muActionPotentialMaps
